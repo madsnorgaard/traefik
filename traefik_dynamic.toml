@@ -6,7 +6,7 @@
     "admin:$apr1$your_hashed_password_here"
   ]
 
-# IP allowlist for admin-only services: Grafana, phpMyAdmin, Portainer
+# IP allowlist for admin-only services: Grafana, Portainer
 # HOW TO USE: Add middleware label to a router in docker-compose:
 #   traefik.http.routers.SERVICE.middlewares=admin-ipallowlist@file
 # REPLACE YOUR_HOME_IP with your real public IP — find it with: curl -s ifconfig.me
